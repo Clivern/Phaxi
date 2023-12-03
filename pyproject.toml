@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=84.2.1", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phaxi"
+dynamic = ["version"]
+description = "Talk to an Arduino from a Raspberry Pi over serial, one JSON message per line."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE.txt"]
+authors = [{ name = "Clivern", email = "hello@clivern.com" }]
+keywords = ["arduino", "serial", "raspberry-pi", "json", "messaging"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Home Automation",
+    "Topic :: System :: Hardware",
+]
+requires-python = ">=3.10"
+dependencies = ["pyserial>=3.5"]
+
+[project.optional-dependencies]
+test = ["pytest>=9.2.0"]
+
+[project.urls]
+Source = "https://github.com/clivern/phax"
+Tracker = "https://github.com/clivern/phax/issues"
+Changelog = "https://github.com/clivern/phax/blob/main/CHANGELOG.rst"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.dynamic]
+version = { attr = "phaxi.__version__" }
+
+[tool.setuptools.package-data]
+phaxi = ["py.typed"]
+
+[tool.pytest.ini_options]
+addopts = "--verbose"
+testpaths = ["tests"]
