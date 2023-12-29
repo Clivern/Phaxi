@@ -2,6 +2,13 @@
 Changelog
 =========
 
+Version 0.1.1
+=============
+
+- The package is split into modules: ``phaxi.errors`` (``PhaxError``, ``PhaxTimeout``), ``phaxi.helpers`` (``open_serial()``) and ``phaxi.phax`` (``Phax``). The public API is unchanged: everything is still imported from ``phaxi``.
+- Test files carry the license header.
+- Added an ``examples`` directory.
+
 Version 0.1.0
 =============
 
