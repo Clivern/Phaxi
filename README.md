@@ -1,4 +1,4 @@
-# phaxi
+# Phaxi
 
 A Python library for a Raspberry Pi to talk to an Arduino over USB serial, using one JSON message per line.
 
