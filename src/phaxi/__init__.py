@@ -21,7 +21,7 @@ from .errors import PhaxError, PhaxTimeout
 from .helpers import open_serial
 from .phax import Phax
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 __all__ = ["Phax", "PhaxError", "PhaxTimeout", "open_serial"]
 
 # A library must not print on its own: the application decides where logs go.
